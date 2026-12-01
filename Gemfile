@@ -12,6 +12,6 @@ group :development, :test do
   gem 'rspec', '~> 3.11'
   gem 'rubocop', '1.93.0'
   gem 'rubocop-performance', '1.27.0'
-  gem 'rubocop-rspec', '3.10.2'
+  gem 'rubocop-rspec', '3.11.0'
   gem 'simplecov', require: false
 end
